@@ -1,0 +1,10 @@
+.form-field {
+    margin-bottom: 1.5rem;
+}
+
+.form-field-error {
+    display: block;
+    color: #f44336;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}

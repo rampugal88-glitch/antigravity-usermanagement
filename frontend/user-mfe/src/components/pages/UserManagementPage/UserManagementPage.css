@@ -1,0 +1,21 @@
+.user-management-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-loading,
+.page-error {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    font-size: 1.2rem;
+}
+
+.page-loading {
+    color: #667eea;
+}
+
+.page-error {
+    color: #f44336;
+}

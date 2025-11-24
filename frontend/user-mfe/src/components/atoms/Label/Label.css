@@ -1,0 +1,11 @@
+.label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.label-required {
+    color: #f44336;
+    margin-left: 0.25rem;
+}
